@@ -111,7 +111,7 @@ from translit import slugify
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
 MAX_LEVELS = 12
 MAX_TEXT = 200_000
-MAX_NAMES = 20
+MAX_NAMES = 24
 MAX_ALSO = 50
 PATH_SEP = "›"
 STRUCTURE_KEYS = ("levels", "section_names")
